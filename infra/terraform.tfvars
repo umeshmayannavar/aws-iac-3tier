@@ -1,0 +1,5 @@
+aws_region   = "ap-south-1"
+project_name = "iac-3tier"
+key_name     = "my-keypair"
+db_username  = "admin"
+db_password  = "ChangeMe123!"
